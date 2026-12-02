@@ -245,6 +245,12 @@ measure the noise floor.
 - [x] Reviewed failure-to-case promotion and offline log mining
 - [x] Synthetic seeded-regression benchmark and write-up
 
+## Architecture decisions
+
+The [architecture decision records](docs/adr/README.md) explain the project's stack, data formats,
+CI interface and statistical methods, including the alternatives considered and conditions for
+revisiting each choice.
+
 ## Development
 
 Requires [uv](https://docs.astral.sh/uv/). The interpreter and every tool version are pinned, so a
